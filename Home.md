@@ -1,4 +1,4 @@
-Welcome to the btc-self-sovereignty wiki!
+Welcome to the BTC-Self-Sovereignty Wiki!
 
 
 https://github.com/user-attachments/assets/f42c79ab-c33d-488a-9124-59d0bc2797d3
